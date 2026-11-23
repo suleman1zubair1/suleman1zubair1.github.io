@@ -1,0 +1,14 @@
+# Source material for the earlier Wild Hunt version, superseded by Pocket Hunt
+WildHunt_Portfolio/
+
+# Local preview server and Claude Code settings
+.claude/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Source material for Pocket Hunt (the site uses assets/pocket-hunt/)
+PocketHunt_Portfolio/
+

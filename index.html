@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M. Suleman | Senior Unity Developer</title>
+  <meta name="description" content="Senior Unity Developer building 2D/3D games, WebGL apps and enterprise simulations. 4 years, 10 games built solo, 181K+ downloads.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="nav__logo" href="#top">M. Suleman</a>
+    <nav class="nav__links">
+      <a href="#games">Games</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact" class="btn btn--small">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Senior Unity Developer · Lahore, Pakistan</p>
+      <h1>I build and ship<br><span class="accent">Unity games and simulations.</span></h1>
+      <p class="hero__lead">
+        I've worked in Unity for 4 years. I made 10 mobile games on my own, from architecture to store release,
+        and I build WebGL and enterprise simulations with client teams.
+      </p>
+      <div class="hero__cta">
+        <a class="btn" href="#games">See my work</a>
+      </div>
+      <ul class="stats">
+        <li><strong>4+</strong><span>years in Unity</span></li>
+        <li><strong id="stat-games">10</strong><span>games built solo</span></li>
+        <li><strong id="stat-downloads">181K+</strong><span>total downloads</span></li>
+        <li><strong>iOS · Android · WebGL</strong><span>platforms</span></li>
+      </ul>
+    </section>
+
+    <section id="games" class="section">
+      <h2 class="section__title"><span class="mono">01</span> Games</h2>
+      <p class="section__lead">Mobile games I made as the only Unity developer, from design to store release.</p>
+      <div class="grid" data-category="game"></div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="section__title"><span class="mono">02</span> Client &amp; enterprise projects</h2>
+      <p class="section__lead">Simulations I built for clients, working with their product and backend teams.</p>
+      <div class="grid" data-category="project"></div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2 class="section__title"><span class="mono">03</span> Technical skills</h2>
+      <div id="skills-grid" class="skills"></div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2 class="section__title"><span class="mono">04</span> Experience</h2>
+      <div class="timeline">
+        <article class="timeline__item">
+          <div class="timeline__meta">Aug 2022 to present</div>
+          <div>
+            <h3>Senior Unity Developer · StackUp Technologies</h3>
+            <p>
+              I build commercial Unity products: mobile games, WebGL apps and enterprise simulations. On mobile
+              titles I'm the only developer and handle design, architecture and release. On enterprise work I build
+              the Unity side while the client's team handles the backend and APIs. I work directly with
+              international clients, designers and product managers.
+            </p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <div class="timeline__meta">Graduated 2022</div>
+          <div>
+            <h3>BS Software Engineering · UET Taxila</h3>
+            <p>University of Engineering &amp; Technology, Taxila, Pakistan.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2 class="section__title"><span class="mono">05</span> Contact</h2>
+      <p class="contact__lead">Open to remote, contract and full-time opportunities worldwide.</p>
+      <div class="hero__cta">
+        <a class="btn" href="mailto:suleman1zubair1@gmail.com">suleman1zubair1@gmail.com</a>
+        <a class="btn btn--ghost" href="https://linkedin.com/in/suleman1zubair1" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> M. Suleman · Built with plain HTML, CSS &amp; JS</p>
+  </footer>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lightbox__close" aria-label="Close">×</button>
+    <div class="lightbox__content"></div>
+  </div>
+
+  <script src="assets/manifest.js"></script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
