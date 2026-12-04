@@ -10,6 +10,7 @@ const ASSETS = {
                             },
                   "video":  "",
                   "downloads":  "",
+                  "landscape":  true,
                   "images":  [
                                  "assets/atlas/cover.jpg"
                              ]
@@ -24,6 +25,7 @@ const ASSETS = {
                                        },
                              "video":  "",
                              "downloads":  "10K+",
+                             "landscape":  false,
                              "images":  [
                                             "assets/basketball-arena/store-1.jpg",
                                             "assets/basketball-arena/store-2.jpg",
@@ -42,6 +44,7 @@ const ASSETS = {
                                      },
                            "video":  "",
                            "downloads":  "10K+",
+                           "landscape":  false,
                            "images":  [
                                           "assets/cargo-delivery/store-1.jpg",
                                           "assets/cargo-delivery/store-2.jpg",
@@ -63,6 +66,7 @@ const ASSETS = {
                                       },
                             "video":  "",
                             "downloads":  "100K+",
+                            "landscape":  false,
                             "images":  [
                                            "assets/carpet-cleaning/store-1.jpg",
                                            "assets/carpet-cleaning/store-2.jpg",
@@ -84,6 +88,7 @@ const ASSETS = {
                                  },
                        "video":  "",
                        "downloads":  "10K+",
+                       "landscape":  false,
                        "images":  [
                                       "assets/hydrostate/store-1.jpg",
                                       "assets/hydrostate/store-2.jpg",
@@ -105,6 +110,7 @@ const ASSETS = {
                                   },
                         "video":  "",
                         "downloads":  "50K+",
+                        "landscape":  false,
                         "images":  [
                                        "assets/magic-hands/store-1.jpg",
                                        "assets/magic-hands/store-2.jpg",
@@ -123,6 +129,7 @@ const ASSETS = {
                                         },
                               "video":  "",
                               "downloads":  "",
+                              "landscape":  false,
                               "images":  [
 
                                          ]
@@ -137,6 +144,7 @@ const ASSETS = {
                                  },
                        "video":  "",
                        "downloads":  "",
+                       "landscape":  true,
                        "images":  [
                                       "assets/mr-shatter/store-1.jpg",
                                       "assets/mr-shatter/store-2.jpg",
@@ -155,6 +163,7 @@ const ASSETS = {
                                   },
                         "video":  "",
                         "downloads":  "",
+                        "landscape":  true,
                         "images":  [
                                        "assets/pocket-hunt/cover.jpg",
                                        "assets/pocket-hunt/shot-1.jpg",
@@ -178,6 +187,7 @@ const ASSETS = {
                                      },
                            "video":  "",
                            "downloads":  "1+",
+                           "landscape":  false,
                            "images":  [
                                           "assets/prime-defender/store-1.jpg",
                                           "assets/prime-defender/store-2.jpg",
@@ -196,6 +206,7 @@ const ASSETS = {
                                  },
                        "video":  "",
                        "downloads":  "1K+",
+                       "landscape":  false,
                        "images":  [
                                       "assets/spice-sort/store-1.jpg",
                                       "assets/spice-sort/store-2.jpg",
@@ -213,6 +224,7 @@ const ASSETS = {
                                    },
                          "video":  "",
                          "downloads":  "500+",
+                         "landscape":  false,
                          "images":  [
                                         "assets/survival-run/store-1.jpg",
                                         "assets/survival-run/store-2.jpg",

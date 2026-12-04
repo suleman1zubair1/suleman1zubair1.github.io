@@ -3,102 +3,105 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
   <title>M. Suleman | Senior Unity Developer</title>
-  <meta name="description" content="Senior Unity Developer building 2D/3D games, WebGL apps and enterprise simulations. 4 years, 10 games built solo, 181K+ downloads.">
+  <meta name="description" content="Senior Unity developer in Lahore, Pakistan. 10 mobile games built solo, 181K+ downloads, plus WebGL and enterprise simulations for clients.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="nav">
-    <a class="nav__logo" href="#top">M. Suleman</a>
-    <nav class="nav__links">
+  <a class="skip" href="#games">Skip to games</a>
+
+  <header class="top">
+    <a class="top__name" href="#intro">M. Suleman</a>
+    <nav class="top__nav" aria-label="Sections">
       <a href="#games">Games</a>
-      <a href="#projects">Projects</a>
+      <a href="#client-work">Client work</a>
       <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact" class="btn btn--small">Contact</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <p class="eyebrow">Senior Unity Developer · Lahore, Pakistan</p>
-      <h1>I build and ship<br><span class="accent">Unity games and simulations.</span></h1>
-      <p class="hero__lead">
-        I've worked in Unity for 4 years. I made 10 mobile games on my own, from architecture to store release,
-        and I build WebGL and enterprise simulations with client teams.
+  <main>
+    <section id="intro" class="intro">
+      <h1>I make Unity games and simulations.</h1>
+      <p class="intro__lead">
+        Senior Unity developer in Lahore, Pakistan. I've built <span id="stat-games">10</span> mobile games on my own,
+        from architecture to store release, with <span id="stat-downloads">181K+</span> downloads on Google Play.
+        I also build WebGL and enterprise simulations with client teams.
       </p>
-      <div class="hero__cta">
-        <a class="btn" href="#games">See my work</a>
-      </div>
-      <ul class="stats">
-        <li><strong>4+</strong><span>years in Unity</span></li>
-        <li><strong id="stat-games">10</strong><span>games built solo</span></li>
-        <li><strong id="stat-downloads">181K+</strong><span>total downloads</span></li>
-        <li><strong>iOS · Android · WebGL</strong><span>platforms</span></li>
-      </ul>
+      <p class="intro__actions">
+        <a class="button" href="mailto:suleman1zubair1@gmail.com">Email me</a>
+        <a class="button button--plain" href="https://linkedin.com/in/suleman1zubair1" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </section>
+
+    <section class="shelf" aria-label="One screen from each game">
+      <ul id="shelf" class="shelf__row"></ul>
     </section>
 
     <section id="games" class="section">
-      <h2 class="section__title"><span class="mono">01</span> Games</h2>
-      <p class="section__lead">Mobile games I made as the only Unity developer, from design to store release.</p>
-      <div class="grid" data-category="game"></div>
+      <header class="section__head">
+        <h2>Games</h2>
+        <p>Mobile games where I was the only Unity developer.</p>
+      </header>
+      <div id="game-list" class="games"></div>
     </section>
 
-    <section id="projects" class="section">
-      <h2 class="section__title"><span class="mono">02</span> Client &amp; enterprise projects</h2>
-      <p class="section__lead">Simulations I built for clients, working with their product and backend teams.</p>
-      <div class="grid" data-category="project"></div>
+    <section id="client-work" class="section">
+      <header class="section__head">
+        <h2>Client work</h2>
+        <p>Simulations built for clients, working with their product and backend teams.</p>
+      </header>
+      <div id="project-list" class="projects"></div>
     </section>
 
-    <section id="skills" class="section">
-      <h2 class="section__title"><span class="mono">03</span> Technical skills</h2>
-      <div id="skills-grid" class="skills"></div>
+    <section id="skills" class="section section--split">
+      <header class="section__head">
+        <h2>Skills</h2>
+      </header>
+      <dl id="skills-list" class="skills"></dl>
     </section>
 
-    <section id="experience" class="section">
-      <h2 class="section__title"><span class="mono">04</span> Experience</h2>
-      <div class="timeline">
-        <article class="timeline__item">
-          <div class="timeline__meta">Aug 2022 to present</div>
-          <div>
-            <h3>Senior Unity Developer · StackUp Technologies</h3>
-            <p>
-              I build commercial Unity products: mobile games, WebGL apps and enterprise simulations. On mobile
-              titles I'm the only developer and handle design, architecture and release. On enterprise work I build
-              the Unity side while the client's team handles the backend and APIs. I work directly with
-              international clients, designers and product managers.
-            </p>
-          </div>
-        </article>
-        <article class="timeline__item">
-          <div class="timeline__meta">Graduated 2022</div>
-          <div>
-            <h3>BS Software Engineering · UET Taxila</h3>
-            <p>University of Engineering &amp; Technology, Taxila, Pakistan.</p>
-          </div>
-        </article>
+    <section id="experience" class="section section--split">
+      <header class="section__head">
+        <h2>Experience</h2>
+      </header>
+      <div class="experience">
+        <div class="experience__item">
+          <h3>Senior Unity Developer, StackUp Technologies</h3>
+          <p class="experience__when">August 2022 to present</p>
+          <p>
+            I build commercial Unity products: mobile games, WebGL apps and enterprise simulations. On mobile
+            titles I'm the only developer and handle design, architecture and release. On enterprise work I build
+            the Unity side while the client's team handles the backend and APIs. I work directly with
+            international clients, designers and product managers.
+          </p>
+        </div>
+        <div class="experience__item">
+          <h3>BS Software Engineering, UET Taxila</h3>
+          <p class="experience__when">Graduated 2022</p>
+          <p>University of Engineering and Technology, Taxila, Pakistan.</p>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="section contact">
-      <h2 class="section__title"><span class="mono">05</span> Contact</h2>
-      <p class="contact__lead">Open to remote, contract and full-time opportunities worldwide.</p>
-      <div class="hero__cta">
-        <a class="btn" href="mailto:suleman1zubair1@gmail.com">suleman1zubair1@gmail.com</a>
-        <a class="btn btn--ghost" href="https://linkedin.com/in/suleman1zubair1" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Open to remote, contract and full-time work.</p>
+      <a class="contact__email" href="mailto:suleman1zubair1@gmail.com">suleman1zubair1@gmail.com</a>
+      <p><a href="https://linkedin.com/in/suleman1zubair1" target="_blank" rel="noopener">LinkedIn profile</a></p>
     </section>
   </main>
 
   <footer class="footer">
-    <p>© <span id="year"></span> M. Suleman · Built with plain HTML, CSS &amp; JS</p>
+    <p>&copy; <span id="year"></span> M. Suleman</p>
   </footer>
 
-  <div id="lightbox" class="lightbox" hidden>
-    <button class="lightbox__close" aria-label="Close">×</button>
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshots">
+    <button class="lightbox__close" type="button" aria-label="Close screenshots">&times;</button>
     <div class="lightbox__content"></div>
   </div>
 

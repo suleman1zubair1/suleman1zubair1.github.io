@@ -19,6 +19,7 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
+Add-Type -AssemblyName System.Drawing
 $assetsRoot = Join-Path $PSScriptRoot "assets"
 $imageExtensions = @(".png", ".jpg", ".jpeg", ".webp", ".gif")
 
@@ -90,6 +91,15 @@ function Get-YouTubeId([string]$url) {
     return ""
 }
 
+# The site shows one wide screenshot or a strip of phone screens, depending on the first image.
+function Test-Landscape([IO.DirectoryInfo]$folder, [string[]]$images) {
+    if ($images.Count -eq 0) { return $false }
+    $path = Join-Path $folder.FullName (Split-Path $images[0] -Leaf)
+    $image = [Drawing.Image]::FromFile($path)
+    try { return $image.Width -gt $image.Height }
+    finally { $image.Dispose() }
+}
+
 function Get-ImageOrder([IO.FileInfo]$file) {
     $group = if ($file.BaseName -eq "cover") { 0 } elseif ($file.Name -like "store-*") { 2 } else { 1 }
     $number = [regex]::Match($file.BaseName, '\d+')
@@ -129,6 +139,7 @@ foreach ($folder in Get-ChildItem $assetsRoot -Directory | Sort-Object Name) {
         links     = $links
         video     = Get-YouTubeId $links.youtube
         downloads = if ($store) { $store.downloads } else { "" }
+        landscape = Test-Landscape $folder $images
         images    = $images
     }
 }
